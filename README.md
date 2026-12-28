@@ -1,6 +1,7 @@
 # Hey, I'm Caleb (`calebhat`)
 
 Building open-source tools for **Linux audio & Bitwig Studio**, **AI-assisted music production**, and **Omarchy / Hyprland** desktop workflows.
+I created an manage an in house ERP app for my Custom Gear manufacturing company as well (private repo)
 
 ---
 
