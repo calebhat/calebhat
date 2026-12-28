@@ -22,11 +22,7 @@ A modular collection of standalone tools for Bitwig Studio 6 automation, DSP/wav
 
 ## Omarchy & Linux Desktop
 
-- [**flea**](https://github.com/calebhat/flea) — Fast, keyboard-first file manager for Omarchy (Quickshell front end, Rust backend)
-- [**omarchy-expose**](https://github.com/calebhat/omarchy-expose) — macOS-style Exposé live window overview + Quick Look for Omarchy
 - [**omarchy-workscape**](https://github.com/calebhat/omarchy-workscape) — Monitor and workspace management suite for Omarchy + Hyprland
 - [**omarchy-themebook**](https://github.com/calebhat/omarchy-themebook) — Installed-theme catalog with favorites and folders
 - [**omarchy-weather**](https://github.com/calebhat/omarchy-weather) — Hourly forecast, live radar, and peek search bar widget
-- [**omarchy-downloads**](https://github.com/calebhat/omarchy-downloads) — Recent downloads bar widget with drag-out file support
 - [**omarchy-read-aloud**](https://github.com/calebhat/omarchy-read-aloud) — Read selected or pasted text aloud with Edge neural voices
-- [**grokbar-omarchy**](https://github.com/calebhat/grokbar-omarchy) — Omarchy bar usage widget
