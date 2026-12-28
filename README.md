@@ -1,4 +1,4 @@
-# Hey, I'm Caleb (`calebhat`)
+# Hey, I'm Caleb (`calebhat`) <!-- pii-guard: allow -->
 
 Building open-source tools for **Linux audio & Bitwig Studio**, **AI-assisted music production**, and **Omarchy / Hyprland** desktop workflows.
 I created an manage an in house ERP app for my Custom Gear manufacturing company as well (private repo)
@@ -13,7 +13,7 @@ A modular collection of standalone tools for Bitwig Studio 6 automation, DSP/wav
 
 | Area | Repositories |
 | :--- | :--- |
-| **Bitwig & Hardware** | [**nova-riff**](https://github.com/calebhat/nova-riff) · [**bitwig-preset-forge**](https://github.com/calebhat/bitwig-preset-forge) · [**bitwig-python-bridge**](https://github.com/calebhat/bitwig-python-bridge) · [**atom-alsa-bridge**](https://github.com/calebhat/atom-alsa-bridge) |
+| **Bitwig & Hardware** | [**nova-riff**](https://github.com/calebhat/nova-riff) · [**nova-align**](https://github.com/calebhat/nova-align) · [**bitwig-preset-forge**](https://github.com/calebhat/bitwig-preset-forge) · [**bitwig-python-bridge**](https://github.com/calebhat/bitwig-python-bridge) · [**bitwig-agent**](https://github.com/calebhat/bitwig-agent) · [**atom-alsa-bridge**](https://github.com/calebhat/atom-alsa-bridge) |
 | **Audio DSP & Synth** | [**synth-dsp-cli**](https://github.com/calebhat/synth-dsp-cli) · [**music-agent-dsp**](https://github.com/calebhat/music-agent-dsp) |
 | **AI Music & Coaching** | [**producer-cartridge-engine**](https://github.com/calebhat/producer-cartridge-engine) · [**fretboard-cards**](https://github.com/calebhat/fretboard-cards) |
 | **Wayland & Voice HUD** | [**wayland-agent-sandbox**](https://github.com/calebhat/wayland-agent-sandbox) · [**omarchy-voice-hud**](https://github.com/calebhat/omarchy-voice-hud) |
