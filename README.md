@@ -7,14 +7,14 @@ I created an manage an in house ERP app for my Custom Gear manufacturing company
 
 ## NOVA Open-Source Suite
 
-A modular collection of standalone tools for Bitwig Studio 6 automation, DSP/wavetable QA, agent-agnostic music production, and isolated Wayland desktop agents.
+A modular collection of 13 standalone tools (plus hub & profile) for Bitwig Studio 6 automation, CLAP 1.2 / VST3 synthesis & vocal alignment, DSP/wavetable QA, agent-agnostic music production, and isolated Wayland desktop agents.
 
 **[Explore the full NOVA Suite Hub →](https://github.com/calebhat/nova-suite)** · **[View all tagged repos →](https://github.com/calebhat?tab=repositories&q=topic:nova-suite)**
 
 | Area | Repositories |
 | :--- | :--- |
-| **Bitwig & Hardware** | [**nova-riff**](https://github.com/calebhat/nova-riff) · [**nova-align**](https://github.com/calebhat/nova-align) · [**bitwig-preset-forge**](https://github.com/calebhat/bitwig-preset-forge) · [**bitwig-python-bridge**](https://github.com/calebhat/bitwig-python-bridge) · [**bitwig-agent**](https://github.com/calebhat/bitwig-agent) · [**atom-alsa-bridge**](https://github.com/calebhat/atom-alsa-bridge) |
-| **Audio DSP & Synth** | [**nova-synth-oss**](https://github.com/calebhat/nova-synth-oss) · [**synth-dsp-cli**](https://github.com/calebhat/synth-dsp-cli) · [**music-agent-dsp**](https://github.com/calebhat/music-agent-dsp) |
+| **Bitwig & Hardware** | [**nova-riff**](https://github.com/calebhat/nova-riff) *(CLAP 1.2, Bass MPE)* · [**nova-align**](https://github.com/calebhat/nova-align) *(CLAP 1.2, vocal surgery)* · [**bitwig-preset-forge**](https://github.com/calebhat/bitwig-preset-forge) · [**bitwig-python-bridge**](https://github.com/calebhat/bitwig-python-bridge) · [**bitwig-agent**](https://github.com/calebhat/bitwig-agent) *(push events)* · [**atom-alsa-bridge**](https://github.com/calebhat/atom-alsa-bridge) |
+| **Audio DSP & Synth** | [**nova-synth-oss**](https://github.com/calebhat/nova-synth-oss) *(VST3 + CLAP 1.2, RTNeural)* · [**synth-dsp-cli**](https://github.com/calebhat/synth-dsp-cli) · [**music-agent-dsp**](https://github.com/calebhat/music-agent-dsp) |
 | **AI Music & Coaching** | [**producer-cartridge-engine**](https://github.com/calebhat/producer-cartridge-engine) · [**fretboard-cards**](https://github.com/calebhat/fretboard-cards) |
 | **Wayland & Voice HUD** | [**wayland-agent-sandbox**](https://github.com/calebhat/wayland-agent-sandbox) · [**omarchy-voice-hud**](https://github.com/calebhat/omarchy-voice-hud) |
 
